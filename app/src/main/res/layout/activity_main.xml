@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0a0a0a"
+    android:padding="12dp">
+    <TextView
+        android:id="@+id/headerText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="app maker :: ostral 4b + quinn 14b"
+        android:textColor="#4a7a55"
+        android:textSize="12sp"
+        android:typeface="monospace" />
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Checking Ostral…"
+        android:textColor="#6fae7d"
+        android:textSize="13sp"
+        android:typeface="monospace" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+        <Button
+            android:id="@+id/tabMaker"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="#1f2a1f"
+            android:text="Maker"
+            android:textColor="#4ade80"
+            android:textSize="13sp"
+            android:typeface="monospace" />
+        <Button
+            android:id="@+id/tabLibrary"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="#1a1a1a"
+            android:text="Library"
+            android:textColor="#d0d0d0"
+            android:textSize="13sp"
+            android:typeface="monospace" />
+        <Button
+            android:id="@+id/tabQueue"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="#1a1a1a"
+            android:text="Queue"
+            android:textColor="#d0d0d0"
+            android:textSize="13sp"
+            android:typeface="monospace" />
+        <Button
+            android:id="@+id/tabSettings"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="#1a1a1a"
+            android:text="Settings"
+            android:textColor="#d0d0d0"
+            android:textSize="13sp"
+            android:typeface="monospace" />
+    </LinearLayout>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="6dp"
+        android:background="#222222" />
+
+    <!-- MAKER -->
+    <LinearLayout
+        android:id="@+id/makerSection"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="APP IDEA"
+            android:textColor="#4a7a55"
+            android:textSize="12sp"
+            android:typeface="monospace" />
+        <EditText
+            android:id="@+id/ideaText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#1a1a1a"
+            android:gravity="top"
+            android:hint="Describe the app you want to make…"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:padding="10dp"
+            android:textColor="#e8e0d0"
+            android:textColorHint="#666666"
+            android:textSize="15sp"
+            android:typeface="monospace" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:paddingEnd="6dp"
+                android:text="Lane:"
+                android:textColor="#d0d0d0"
+                android:textSize="13sp"
+                android:typeface="monospace" />
+            <Spinner
+                android:id="@+id/laneSpinner"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="#1a1a1a" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/designButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="#1f2a1f"
+                android:text="Design with Ostral"
+                android:textColor="#4ade80"
+                android:textSize="13sp"
+                android:typeface="monospace" />
+            <Button
+                android:id="@+id/buildButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="#1f2a1f"
+                android:text="Build heavy"
+                android:textColor="#ffb454"
+                android:textSize="13sp"
+                android:typeface="monospace" />
+            <Button
+                android:id="@+id/saveButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="#1a1a1a"
+                android:text="Save"
+                android:textColor="#d0d0d0"
+                android:textSize="13sp"
+                android:typeface="monospace" />
+        </LinearLayout>
+        <ScrollView
+            android:id="@+id/makerScroll"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="8dp"
+            android:layout_weight="1">
+            <TextView
+                android:id="@+id/outputText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ostral (4B) does interface + brainpower: screens, layout, copy, flow, simple logic. Anything outside its purview goes to Quinn 14B and up. Heavy patterns land in the Queue to be weighted into Ostral."
+                android:textColor="#d0d0d0"
+                android:textSize="14sp"
+                android:lineSpacingExtra="2dp"
+                android:typeface="monospace" />
+        </ScrollView>
+    </LinearLayout>
+
+    <!-- LIBRARY -->
+    <LinearLayout
+        android:id="@+id/librarySection"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <EditText
+            android:id="@+id/librarySearch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#1a1a1a"
+            android:hint="Search projects…"
+            android:padding="10dp"
+            android:textColor="#e8e0d0"
+            android:textColorHint="#666666"
+            android:textSize="14sp"
+            android:typeface="monospace" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/libraryRefreshButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="#1f2a1f"
+                android:text="Refresh"
+                android:textColor="#4ade80"
+                android:textSize="13sp"
+                android:typeface="monospace" />
+            <EditText
+                android:id="@+id/libraryIndexText"
+                android:layout_width="64dp"
+                android:layout_height="wrap_content"
+                android:background="#1a1a1a"
+                android:hint="#"
+                android:inputType="number"
+                android:padding="10dp"
+                android:textColor="#e8e0d0"
+                android:textColorHint="#666666"
+                android:textSize="14sp"
+                android:typeface="monospace" />
+            <Button
+                android:id="@+id/libraryOpenButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="#1f2a1f"
+                android:text="Open #"
+                android:textColor="#4ade80"
+                android:textSize="13sp"
+                android:typeface="monospace" />
+            <Button
+                android:id="@+id/libraryDeleteButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="#2a1f1f"
+                android:text="Delete #"
+                android:textColor="#ff8a80"
+                android:textSize="13sp"
+                android:typeface="monospace" />
+        </LinearLayout>
+        <ScrollView
+            android:id="@+id/libraryScroll"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="8dp"
+            android:layout_weight="1">
+            <TextView
+                android:id="@+id/libraryText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="(no projects yet)"
+                android:textColor="#d0d0d0"
+                android:textSize="14sp"
+                android:lineSpacingExtra="2dp"
+                android:typeface="monospace" />
+        </ScrollView>
+    </LinearLayout>
+
+    <!-- QUEUE -->
+    <LinearLayout
+        android:id="@+id/queueSection"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="WEIGHTING QUEUE — heavy patterns to teach down to Ostral"
+            android:textColor="#4a7a55"
+            android:textSize="12sp"
+            android:typeface="monospace" />
+        <ScrollView
+            android:id="@+id/queueScroll"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="8dp"
+            android:layout_weight="1">
+            <TextView
+                android:id="@+id/queueText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="(queue empty)"
+                android:textColor="#d0d0d0"
+                android:textSize="14sp"
+                android:lineSpacingExtra="2dp"
+                android:typeface="monospace" />
+        </ScrollView>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/queueRefreshButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="#1f2a1f"
+                android:text="Refresh"
+                android:textColor="#4ade80"
+                android:textSize="13sp"
+                android:typeface="monospace" />
+            <EditText
+                android:id="@+id/queueIndexText"
+                android:layout_width="64dp"
+                android:layout_height="wrap_content"
+                android:background="#1a1a1a"
+                android:hint="#"
+                android:inputType="number"
+                android:padding="10dp"
+                android:textColor="#e8e0d0"
+                android:textColorHint="#666666"
+                android:textSize="14sp"
+                android:typeface="monospace" />
+            <Button
+                android:id="@+id/queueApproveButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="#1f2a1f"
+                android:text="Mark weighted #"
+                android:textColor="#4ade80"
+                android:textSize="13sp"
+                android:typeface="monospace" />
+        </LinearLayout>
+        <EditText
+            android:id="@+id/queuePatternText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="#1a1a1a"
+            android:hint="Log a pattern by hand…"
+            android:padding="10dp"
+            android:textColor="#e8e0d0"
+            android:textColorHint="#666666"
+            android:textSize="14sp"
+            android:typeface="monospace" />
+        <Button
+            android:id="@+id/queueAddButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="#1f2a1f"
+            android:text="Add pattern to queue"
+            android:textColor="#4ade80"
+            android:textSize="13sp"
+            android:typeface="monospace" />
+    </LinearLayout>
+
+    <!-- SETTINGS -->
+    <LinearLayout
+        android:id="@+id/settingsSection"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="OSTRAL ENDPOINT (4B, S20)"
+                    android:textColor="#4a7a55"
+                    android:textSize="12sp"
+                    android:typeface="monospace" />
+                <EditText
+                    android:id="@+id/ostralEndpointText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#1a1a1a"
+                    android:inputType="textUri"
+                    android:padding="10dp"
+                    android:text="http://127.0.0.1:8080"
+                    android:textColor="#e8e0d0"
+                    android:textSize="14sp"
+                    android:typeface="monospace" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="QUINN ENDPOINT (14B+, Kaggle — empty until a session is up)"
+                    android:textColor="#4a7a55"
+                    android:textSize="12sp"
+                    android:typeface="monospace" />
+                <EditText
+                    android:id="@+id/quinnEndpointText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#1a1a1a"
+                    android:hint="https://…"
+                    android:inputType="textUri"
+                    android:padding="10dp"
+                    android:textColor="#e8e0d0"
+                    android:textColorHint="#666666"
+                    android:textSize="14sp"
+                    android:typeface="monospace" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="OSTRAL MODEL NAME"
+                    android:textColor="#4a7a55"
+                    android:textSize="12sp"
+                    android:typeface="monospace" />
+                <EditText
+                    android:id="@+id/ostralModelText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#1a1a1a"
+                    android:padding="10dp"
+                    android:text="ostral"
+                    android:textColor="#e8e0d0"
+                    android:textSize="14sp"
+                    android:typeface="monospace" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="QUINN MODEL NAME"
+                    android:textColor="#4a7a55"
+                    android:textSize="12sp"
+                    android:typeface="monospace" />
+                <EditText
+                    android:id="@+id/quinnModelText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#1a1a1a"
+                    android:padding="10dp"
+                    android:text="quinn"
+                    android:textColor="#e8e0d0"
+                    android:textSize="14sp"
+                    android:typeface="monospace" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="PURVIEW BOUNDARY — what stays with Ostral, what goes heavy"
+                    android:textColor="#4a7a55"
+                    android:textSize="12sp"
+                    android:typeface="monospace" />
+                <EditText
+                    android:id="@+id/purviewText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#1a1a1a"
+                    android:gravity="top"
+                    android:inputType="textMultiLine"
+                    android:minLines="4"
+                    android:padding="10dp"
+                    android:textColor="#e8e0d0"
+                    android:textSize="14sp"
+                    android:typeface="monospace" />
+                <TextView
+                    android:id="@+id/settingsNoteText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Ostral lives on the S20 at 127.0.0.1:8080. On any other phone that address means that phone itself, not the S20 — point the Ostral endpoint at the S20's Tailscale address once its server is opened with --host 0.0.0.0."
+                    android:textColor="#8a8a8a"
+                    android:textSize="13sp"
+                    android:typeface="monospace" />
+            </LinearLayout>
+        </ScrollView>
+        <Button
+            android:id="@+id/settingsSaveButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="#1f2a1f"
+            android:text="Save settings"
+            android:textColor="#4ade80"
+            android:textSize="13sp"
+            android:typeface="monospace" />
+    </LinearLayout>
+</LinearLayout>
